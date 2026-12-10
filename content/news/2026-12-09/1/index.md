@@ -7,9 +7,7 @@ taxonomies:
     category: ["Blog"]
 authors: ["Bastian Greshake Tzovaras", "thesupertechie"]
 extra:
-    authors_codeberg:
-         "Bastian Greshake Tzovaras": "gedankenstuecke",
-         "thesupertechie": "thesupertechie"
+    authors_codeberg: ["Bastian Greshake Tzovaras": "gedankenstuecke", "thesupertechie": "thesupertechie"]
     keywords: ["french national library", "bnf", "archiving", "maps", "library"]
 ---
 
