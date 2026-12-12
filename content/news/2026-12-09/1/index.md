@@ -16,13 +16,13 @@ extra:
 
 When we think of libraries and archives, we tend to mostly think of written texts instead of maps: Shelves full of printed books, neatly organised next to reading rooms. Or maybe of the archives with stacks of old magazines and newspapers (and maybe even microfiche reels) that are waiting to be used by researchers. But just as digitization has changed how the written word is archived and preserved, it has changed how people consume – and archive – maps as well.
 
-Digital content, especially interactive content, tends to be a lot more ephemeral in comparison to other media forms. While for printed text, archiving a full copy of the text, including is presentation has a clear boundary, websites increasingly on hundreds of moving parts: That can be external content delivery networks for styling or loading Javascript libraries to make them interactive, or interacting with remote APIs to load in data.
+Digital content, especially interactive content, tends to be a lot more ephemeral in comparison to other media forms. While for printed text, archiving a full copy of the text, including is presentation has a clear boundary, websites increasingly rely on hundreds of moving parts: That can be external content delivery networks for styling or loading Javascript libraries to make them interactive, or interacting with remote APIs to load in data.
 
 As printed paper maps have mostly been replaced by interactive maps delivered via web platforms, the same problems apply to them creating a challenge of how to preserve for the long-term how people interacted with digital maps in the past. As part of wanting to overcome this problem, the French National Library, *[Bibliothèque nationale de France](https://www.bnf.fr/fr)* or *BnF*, has been archiving CoMaps and the corresponding map files since November 2025.
 
 A couple of times a year, the CoMaps team submits the APK files along with the then-current map files to the BnF, to preserve them in a way that will be accessible and useful for people, allowing them to not just view the older map files, but also experience them in a CoMaps version as was used at this time point.
 
-To help us explain why the archiving of maps is important, and how it works technically, we talked via email with Pierre Bonneau is a curator at the BnF and responsible for the preservation of printed and digital maps currently available in France. He was so kind to share a look behind the scenes:
+To help us explain why the archiving of maps is important, and how it works technically, we talked via email with Pierre Bonneau, who is a curator at the BnF and responsible for the preservation of printed and digital maps currently available in France. He was so kind to share a look behind the scenes:
 
 **CoMaps: Why is the BnF interested in archiving CoMaps and its map files?**
 
