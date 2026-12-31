@@ -1,5 +1,5 @@
 ---
-title: "Release 2026.12.27 - Improved dark mode clarity and Android Auto perspective/UI improvements"
+title: "Release 2026.12.27 - Indoor maps and a further improved dark mode"
 description:
 date: 2026-12-27T10:43:33-00:00
 slug: "Release-2026.12.27-release-notes"
