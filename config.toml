@@ -61,7 +61,7 @@ taxonomies = "on"
 [[extra.social_media]]
 title = "mastodon"
 icon = "mastodon.svg"
-link = "https://floss.social/@CoMaps"
+link = "https://en.osm.town/@CoMaps"
 
 [[extra.social_media]]
 title = "pixelfed"
