@@ -7,7 +7,7 @@ taxonomies:
     category: ["Release"]
 ---
 
-**Available on**: [App Store](https://apps.apple.com/app/comaps/id6747180809) | [F-Droid](https://f-droid.org/packages/app.comaps.fdroid/) (update pending) | [Google Play](https://play.google.com/store/apps/details?id=app.comaps.google) | [Flathub](https://flathub.org/en/apps/app.comaps.comaps) | [Codeberg](https://codeberg.org/comaps/comaps/releases/tag/v2026.12.27-9).
+**Available on**: [App Store](https://apps.apple.com/app/comaps/id6747180809) | [F-Droid](https://f-droid.org/packages/app.comaps.fdroid/) | [Google Play](https://play.google.com/store/apps/details?id=app.comaps.google) | [Flathub](https://flathub.org/en/apps/app.comaps.comaps) | [Codeberg](https://codeberg.org/comaps/comaps/releases/tag/v2026.12.27-9).
 
 ## Highlights
 
